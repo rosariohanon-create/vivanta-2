@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Formulario Estratégico Vivanta</title>
+
+<style>
+:root{
+  --olive:#5B5D1A;
+  --olive-dark:#444611;
+  --cream:#F7F6EF;
+  --white:#FFFFFF;
+  --text:#4A4B18;
+  --gray:#777;
+  --line:#E4E1D2;
+}
+
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.6;
+}
+
+.container{
+  max-width:900px;
+  margin:auto;
+  padding:24px;
+}
+
+.card{
+  background:var(--white);
+  padding:28px;
+  border-radius:22px;
+  box-shadow:0 8px 24px rgba(0,0,0,.08);
+}
+
+.logo{
+  text-align:center;
+  margin-bottom:25px;
+}
+
+.logo h1{
+  font-size:50px;
+  margin:0;
+  color:var(--olive);
+  font-weight:500;
+}
+
+.logo p{
+  letter-spacing:4px;
+  margin-top:-8px;
+  font-size:13px;
+  color:var(--olive);
+}
+
+.section{
+  border-bottom:1px solid var(--line);
+  padding:28px 0;
+}
+
+h2{
+  color:var(--olive);
+  margin-bottom:8px;
+}
+
+.help{
+  color:var(--gray);
+  font-size:14px;
+  font-style:italic;
+  margin-bottom:12px;
+}
+
+label{
+  display:block;
+  margin:9px 0;
+}
+
+input[type="checkbox"],
+input[type="radio"]{
+  accent-color:var(--olive);
+  margin-right:8px;
+}
+
+textarea,
+input[type="text"]{
+  width:100%;
+  padding:13px;
+  border-radius:12px;
+  border:1px solid #ccc;
+  margin-top:10px;
+  font-size:15px;
+  box-sizing:border-box;
+}
+
+textarea{
+  min-height:95px;
+}
+
+button{
+  width:100%;
+  padding:18px;
+  background:var(--olive);
+  color:white;
+  border:0;
+  border-radius:14px;
+  font-size:18px;
+  font-weight:bold;
+  margin-top:28px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:var(--olive-dark);
+}
+
+.note{
+  background:var(--cream);
+  border-left:5px solid var(--olive);
+  padding:16px;
+  border-radius:12px;
+  margin:20px 0;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<div class="card">
+
+<div class="logo">
+  <h1>Vivanta</h1>
+  <p>VIVE VIBRANTE</p>
+</div>
+
+<div class="note">
+  Este formulario ayuda a construir la estrategia de Vivanta como shop de productos non-toxic importados de Estados Unidos hacia Nicaragua, y de Vida Consciente con las Sissies como canal educativo.
+</div>
+
+<form id="form">
+
+<!-- DISCOVERY -->
+<div class="section">
+<h2>1. ¿Qué problema quiere resolver Vivanta?</h2>
+<p class="help">Ejemplo: reducir tóxicos, simplificar el bienestar, ayudar a comprar mejor.</p>
+<label><input type="checkbox" name="problema" value="Reducir exposición diaria a tóxicos">Reducir exposición diaria a tóxicos</label>
+<label><input type="checkbox" name="problema" value="Educar sobre vida consciente">Educar sobre vida consciente</label>
+<label><input type="checkbox" name="problema" value="Facilitar acceso a productos non-toxic">Facilitar acceso a productos non-toxic</label>
+<label><input type="checkbox" name="problema" value="Hacer el wellness más simple">Hacer el wellness más simple</label>
+<textarea name="problema_extra" placeholder="Comentarios adicionales..."></textarea>
+</div>
+
+<div class="section">
+<h2>2. ¿Quién es el cliente principal?</h2>
+<p class="help">Ejemplo: mujeres jóvenes, mamás, familias, personas iniciando una vida más saludable.</p>
+<label><input type="checkbox" name="cliente" value="Mujeres jóvenes">Mujeres jóvenes</label>
+<label><input type="checkbox" name="cliente" value="Mamás y familias">Mamás y familias</label>
+<label><input type="checkbox" name="cliente" value="Personas wellness">Personas interesadas en wellness</label>
+<label><input type="checkbox" name="cliente" value="Personas que quieren empezar poco a poco">Personas que quieren empezar poco a poco</label>
+<textarea name="cliente_extra" placeholder="Describan al cliente ideal..."></textarea>
+</div>
+
+<div class="section">
+<h2>3. ¿Dónde opera y dónde quiere operar?</h2>
+<label><input type="checkbox" name="geografia" value="Nicaragua">Nicaragua</label>
+<label><input type="checkbox" name="geografia" value="Managua">Managua</label>
+<label><input type="checkbox" name="geografia" value="Online">Online</label>
+<label><input type="checkbox" name="geografia" value="Centroamérica">Centroamérica en el futuro</label>
+<textarea name="geografia_extra" placeholder="Agregar mercados deseados..."></textarea>
+</div>
+
+<div class="section">
+<h2>4. ¿Cuál es el modelo de negocio actual?</h2>
+<label><input type="checkbox" name="modelo" value="Shop online">Shop online</label>
+<label><input type="checkbox" name="modelo" value="Instagram / WhatsApp">Venta por Instagram / WhatsApp</label>
+<label><input type="checkbox" name="modelo" value="Pop ups / ferias">Pop ups / ferias</label>
+<label><input type="checkbox" name="modelo" value="Canal educativo + venta">Canal educativo + venta</label>
+<textarea name="modelo_extra" placeholder="Explicar cómo venden hoy..."></textarea>
+</div>
+
+<div class="section">
+<h2>5. ¿Cuál es la ambición?</h2>
+<label><input type="radio" name="ambicion" value="Lifestyle business">Negocio lifestyle</label>
+<label><input type="radio" name="ambicion" value="Crecimiento fuerte en Nicaragua">Crecimiento fuerte en Nicaragua</label>
+<label><input type="radio" name="ambicion" value="Dominio de categoría">Ser la referencia #1 de vida consciente</label>
+<label><input type="radio" name="ambicion" value="Expansión regional">Expandirse regionalmente</label>
+<textarea name="ambicion_extra" placeholder="¿Qué tan grande quieren que sea Vivanta?"></textarea>
+</div>
+
+<div class="section">
+<h2>6. ¿Qué hace diferente a Vivanta hoy?</h2>
+<label><input type="checkbox" name="diferencia" value="Productos importados de USA">Productos importados de USA</label>
+<label><input type="checkbox" name="diferencia" value="Curaduría non-toxic">Curaduría non-toxic</label>
+<label><input type="checkbox" name="diferencia" value="Educación cercana">Educación cercana</label>
+<label><input type="checkbox" name="diferencia" value="Marca humana">Marca humana y familiar</label>
+<textarea name="diferencia_extra" placeholder="¿Qué no hace nadie igual que ustedes?"></textarea>
+</div>
+
+<div class="section">
+<h2>7. ¿Cuáles son los riesgos o incertidumbres?</h2>
+<label><input type="checkbox" name="riesgos" value="Educar al mercado">Educar al mercado</label>
+<label><input type="checkbox" name="riesgos" value="Costos de importación">Costos de importación</label>
+<label><input type="checkbox" name="riesgos" value="Competencia por precio">Competencia por precio</label>
+<label><input type="checkbox" name="riesgos" value="Desconfianza del consumidor">Desconfianza del consumidor</label>
+<textarea name="riesgos_extra" placeholder="Agregar otros riesgos..."></textarea>
+</div>
+
+<div class="section">
+<h2>8. ¿Dónde debería estar Vivanta en 3–5 años?</h2>
+<p class="help">Ejemplo: comunidad fuerte, tienda líder, productos propios, expansión.</p>
+<textarea name="futuro" placeholder="Escriban cómo imaginan Vivanta en 3–5 años..."></textarea>
+</div>
+
+<!-- NORTH STAR -->
+<div class="section">
+<h2>9. Propósito: si Vivanta desapareciera, ¿qué perdería el mundo?</h2>
+<label><input type="checkbox" name="proposito" value="Acceso a productos más limpios">Acceso a productos más limpios</label>
+<label><input type="checkbox" name="proposito" value="Educación sencilla sobre bienestar">Educación sencilla sobre bienestar</label>
+<label><input type="checkbox" name="proposito" value="Una guía confiable para empezar">Una guía confiable para empezar</label>
+<textarea name="proposito_extra" placeholder="Completar: Vivanta existe para resolver..."></textarea>
+</div>
+
+<div class="section">
+<h2>10. Visión: ¿cómo se ve el mundo si Vivanta tiene éxito?</h2>
+<p class="help">Ejemplo: una Nicaragua donde vivir limpio sea simple, accesible y cotidiano.</p>
+<label><input type="checkbox" name="vision" value="Personas tomando decisiones más conscientes">Personas tomando decisiones más conscientes</label>
+<label><input type="checkbox" name="vision" value="Familias reduciendo tóxicos cotidianos">Familias reduciendo tóxicos cotidianos</label>
+<label><input type="checkbox" name="vision" value="Wellness simple y accesible">Wellness simple y accesible</label>
+<textarea name="vision_extra" placeholder="A world where / Un mundo donde..."></textarea>
+</div>
+
+<div class="section">
+<h2>11. Valores: ¿qué no están dispuestas a sacrificar?</h2>
+<label><input type="checkbox" name="valores" value="Confianza antes que ventas">Confianza antes que ventas</label>
+<label><input type="checkbox" name="valores" value="Educación sin miedo">Educación sin miedo</label>
+<label><input type="checkbox" name="valores" value="Productos realmente alineados">Productos realmente alineados</label>
+<label><input type="checkbox" name="valores" value="Progreso sobre perfección">Progreso sobre perfección</label>
+<textarea name="valores_extra" placeholder="¿Qué sacrificarían aunque cueste ventas o crecimiento?"></textarea>
+</div>
+
+<!-- STRATEGIC GOALS -->
+<div class="section">
+<h2>12. ¿Qué debe ser verdad en 3 años para sobrevivir?</h2>
+<label><input type="checkbox" name="sobrevivir" value="Comunidad activa">Tener una comunidad activa</label>
+<label><input type="checkbox" name="sobrevivir" value="Confianza fuerte">Ser una marca confiable</label>
+<label><input type="checkbox" name="sobrevivir" value="Diferenciación clara">Tener diferenciación clara</label>
+<label><input type="checkbox" name="sobrevivir" value="Flujo constante de productos">Tener flujo constante de productos importados</label>
+<textarea name="sobrevivir_extra" placeholder="Agregar condiciones esenciales..."></textarea>
+</div>
+
+<div class="section">
+<h2>13. ¿Qué señales indicarían éxito futuro?</h2>
+<label><input type="checkbox" name="senales" value="La gente recomienda Vivanta">La gente recomienda Vivanta</label>
+<label><input type="checkbox" name="senales" value="Vida Consciente educa y convierte">Vida Consciente educa y convierte</label>
+<label><input type="checkbox" name="senales" value="Vivanta es referencia local">Vivanta es referencia local</label>
+<label><input type="checkbox" name="senales" value="Clientes repiten compra">Clientes repiten compra</label>
+<textarea name="senales_extra" placeholder="Otras señales de éxito..."></textarea>
+</div>
+
+<div class="section">
+<h2>14. ¿Qué están dispuestas a sacrificar?</h2>
+<label><input type="checkbox" name="tradeoffs" value="No vender productos no alineados">No vender productos no alineados</label>
+<label><input type="checkbox" name="tradeoffs" value="Crecer más lento por curaduría">Crecer más lento por curaduría</label>
+<label><input type="checkbox" name="tradeoffs" value="No competir por precio">No competir por precio</label>
+<label><input type="checkbox" name="tradeoffs" value="Educar antes de vender">Educar antes de vender</label>
+<textarea name="tradeoffs_extra" placeholder="¿Qué decisiones difíciles aceptarían?"></textarea>
+</div>
+
+<!-- OTSW -->
+<div class="section">
+<h2>15. Oportunidades externas</h2>
+<label><input type="checkbox" name="oportunidades" value="Crecimiento del wellness">Crecimiento del wellness</label>
+<label><input type="checkbox" name="oportunidades" value="Más interés en productos limpios">Más interés en productos limpios</label>
+<label><input type="checkbox" name="oportunidades" value="Poca educación local">Poca educación local en Nicaragua</label>
+<label><input type="checkbox" name="oportunidades" value="Social commerce">Ventas por comunidad y redes</label>
+<textarea name="oportunidades_extra" placeholder="Otras oportunidades externas..."></textarea>
+</div>
+
+<div class="section">
+<h2>16. Amenazas externas</h2>
+<label><input type="checkbox" name="amenazas" value="Competidores más baratos">Competidores más baratos</label>
+<label><input type="checkbox" name="amenazas" value="Desinformación wellness">Desinformación wellness</label>
+<label><input type="checkbox" name="amenazas" value="Problemas de importación">Problemas de importación</label>
+<label><input type="checkbox" name="amenazas" value="Saturación de marcas aesthetic">Saturación de marcas aesthetic</label>
+<textarea name="amenazas_extra" placeholder="Otras amenazas externas..."></textarea>
+</div>
+
+<div class="section">
+<h2>17. Fortalezas internas conectadas a oportunidades</h2>
+<label><input type="checkbox" name="fortalezas" value="Las Sissies generan confianza">Las Sissies generan confianza</label>
+<label><input type="checkbox" name="fortalezas" value="Buen gusto visual">Buen gusto visual</label>
+<label><input type="checkbox" name="fortalezas" value="Curaduría de productos">Curaduría de productos</label>
+<label><input type="checkbox" name="fortalezas" value="Educación cercana">Educación cercana</label>
+<textarea name="fortalezas_extra" placeholder="¿Qué fortalezas ayudan a capturar oportunidades?"></textarea>
+</div>
+
+<div class="section">
+<h2>18. Debilidades internas conectadas a amenazas</h2>
+<label><input type="checkbox" name="debilidades" value="Marca todavía pequeña">Marca todavía pequeña</label>
+<label><input type="checkbox" name="debilidades" value="Poca claridad entre shop y canal educativo">Poca claridad entre shop y canal educativo</label>
+<label><input type="checkbox" name="debilidades" value="Dependencia de importación">Dependencia de importación</label>
+<label><input type="checkbox" name="debilidades" value="Catálogo limitado">Catálogo limitado</label>
+<textarea name="debilidades_extra" placeholder="¿Qué debilidades las exponen más?"></textarea>
+</div>
+
+<!-- IMPERATIVES -->
+<div class="section">
+<h2>19. ¿Qué principio debería guiar todas las decisiones?</h2>
+<label><input type="checkbox" name="imperativos" value="Educar antes de vender">Educar antes de vender</label>
+<label><input type="checkbox" name="imperativos" value="Empezar pequeño">Empezar pequeño</label>
+<label><input type="checkbox" name="imperativos" value="Menos miedo, más intención">Menos miedo, más intención</label>
+<label><input type="checkbox" name="imperativos" value="Del producto al ritual">Del producto al ritual</label>
+<textarea name="imperativos_extra" placeholder="Agregar otros principios memorables..."></textarea>
+</div>
+
+<div class="section">
+<h2>20. ¿Qué debería dejar de hacer Vivanta?</h2>
+<label><input type="checkbox" name="stop" value="Vender sin educar">Vender sin educar</label>
+<label><input type="checkbox" name="stop" value="Publicar contenido genérico">Publicar contenido genérico</label>
+<label><input type="checkbox" name="stop" value="Competir por precio">Competir por precio</label>
+<label><input type="checkbox" name="stop" value="Usar mensajes de miedo">Usar mensajes de miedo</label>
+<textarea name="stop_extra" placeholder="¿Qué más deberían dejar de hacer?"></textarea>
+</div>
+
+<div class="section">
+<h2>21. ¿Qué debería priorizar Vivanta desde ahora?</h2>
+<label><input type="checkbox" name="priorizar" value="Comunidad">Comunidad</label>
+<label><input type="checkbox" name="priorizar" value="Educación">Educación</label>
+<label><input type="checkbox" name="priorizar" value="Productos héroe">Productos héroe</label>
+<label><input type="checkbox" name="priorizar" value="Rituales y hábitos">Rituales y hábitos</label>
+<textarea name="priorizar_extra" placeholder="Prioridades estratégicas..."></textarea>
+</div>
+
+<button type="button" onclick="enviarWhatsApp()">Enviar respuestas por WhatsApp</button>
+
+</form>
+</div>
+</div>
+
+<script>
+function enviarWhatsApp(){
+  const form = document.getElementById("form");
+  const data = new FormData(form);
+
+  function checked(name){
+    return data.getAll(name).join(", ") || "Sin respuesta";
+  }
+
+  function text(name){
+    return data.get(name) || "Sin comentarios";
+  }
+
+  let msg = "🌿 FORMULARIO ESTRATÉGICO VIVANTA 🌿%0A%0A";
+
+  const preguntas = [
+    ["1. Problema", checked("problema"), text("problema_extra")],
+    ["2. Cliente", checked("cliente"), text("cliente_extra")],
+    ["3. Geografía", checked("geografia"), text("geografia_extra")],
+    ["4. Modelo", checked("modelo"), text("modelo_extra")],
+    ["5. Ambición", data.get("ambicion") || "Sin respuesta", text("ambicion_extra")],
+    ["6. Diferenciación", checked("diferencia"), text("diferencia_extra")],
+    ["7. Riesgos", checked("riesgos"), text("riesgos_extra")],
+    ["8. Futuro 3-5 años", text("futuro"), ""],
+    ["9. Propósito", checked("proposito"), text("proposito_extra")],
+    ["10. Visión", checked("vision"), text("vision_extra")],
+    ["11. Valores", checked("valores"), text("valores_extra")],
+    ["12. Sobrevivir en 3 años", checked("sobrevivir"), text("sobrevivir_extra")],
+    ["13. Señales de éxito", checked("senales"), text("senales_extra")],
+    ["14. Trade-offs", checked("tradeoffs"), text("tradeoffs_extra")],
+    ["15. Oportunidades", checked("oportunidades"), text("oportunidades_extra")],
+    ["16. Amenazas", checked("amenazas"), text("amenazas_extra")],
+    ["17. Fortalezas", checked("fortalezas"), text("fortalezas_extra")],
+    ["18. Debilidades", checked("debilidades"), text("debilidades_extra")],
+    ["19. Imperativos", checked("imperativos"), text("imperativos_extra")],
+    ["20. Qué dejar de hacer", checked("stop"), text("stop_extra")],
+    ["21. Qué priorizar", checked("priorizar"), text("priorizar_extra")]
+  ];
+
+  preguntas.forEach(p => {
+    msg += `${p[0]}:%0A${p[1]}%0AComentarios: ${p[2]}%0A%0A`;
+  });
+
+  window.open("https://wa.me/50587592631?text=" + msg, "_blank");
+}
+</script>
+
+</body>
+</html>
